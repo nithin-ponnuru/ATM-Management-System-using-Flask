@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select Transaction Type</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Select Transaction Type</h2>
+
+    <form method="POST">
+        <button type="submit" name="type" value="domestic">Domestic</button>
+        <br><br>
+        <button type="submit" name="type" value="international">International</button>
+    </form>
+</div>
+</body>
+</html>

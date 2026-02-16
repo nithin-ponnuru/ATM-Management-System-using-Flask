@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Receipt</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>IPPB ATM Receipt</h2>
+        <p>Transaction: {{ transaction }}</p>
+
+        {% if amount %}
+        <p>Amount: ₹ {{ amount }}</p>
+        {% endif %}
+
+        <p>Available Balance: ₹ {{ balance }}</p>
+
+        <p>Date & Time: {{ date }} {{ time }}</p>
+
+        <a href="/logout">Exit</a>
+    </div>
+</body>
+</html>

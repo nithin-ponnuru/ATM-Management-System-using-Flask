@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>International Receipt</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container receipt">
+
+    <h2>IPPB ATM RECEIPT</h2>
+
+    <p><strong>Transaction:</strong> International Cash Withdraw</p>
+    <hr>
+
+    <p><strong>Withdraw Amount ($):</strong> {{ dollars }}</p>
+    <p><strong>Indian Amount (₹):</strong> {{ indian_amount }}</p>
+
+    <hr>
+
+    <p><strong>Conversion Fee:</strong> {{ conversion_fee }}</p>
+    <p><strong>GST (18%):</strong> {{ gst }}</p>
+    <p><strong>Platform Fee:</strong> {{ platform_fee }}</p>
+
+    <hr>
+
+    <p><strong>Remaining Dollars:</strong> {{ remaining }}</p>
+    <p>Date & Time: {{ date }} {{ time }}</p>
+
+    <hr>
+    <p>Status: SUCCESS</p>
+
+    <a href="/logout">Exit</a>
+
+</div>
+
+</body>
+</html>

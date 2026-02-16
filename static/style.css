@@ -1,0 +1,98 @@
+/* ===== BODY (ATM SCREEN) ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', monospace;
+    background: radial-gradient(circle at center, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* ===== ATM SCREEN BOX ===== */
+.container {
+    width: 420px;
+    padding: 40px;
+    border-radius: 15px;
+    background: #111;
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.3);
+    text-align: center;
+    color: #00ffcc;
+    border: 2px solid #00ffcc;
+}
+
+/* ===== TITLE ===== */
+h2 {
+    margin-bottom: 25px;
+    color: #00ffcc;
+    letter-spacing: 2px;
+}
+
+/* ===== INPUT ===== */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 5px;
+    border: 1px solid #00ffcc;
+    background: black;
+    color: #00ffcc;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* ===== BUTTON ===== */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: black;
+    color: #00ffcc;
+    border: 2px solid #00ffcc;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #00ffcc;
+    color: black;
+    box-shadow: 0 0 10px #00ffcc;
+}
+
+/* ===== MENU LINKS ===== */
+a {
+    display: block;
+    margin: 12px 0;
+    padding: 12px;
+    text-decoration: none;
+    background: black;
+    color: #00ffcc;
+    border: 1px solid #00ffcc;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #00ffcc;
+    color: black;
+    box-shadow: 0 0 10px #00ffcc;
+}
+
+/* ===== ERROR ===== */
+.error {
+    margin-top: 10px;
+    color: red;
+}
+
+/* ===== RECEIPT ===== */
+.receipt {
+    text-align: center;
+    font-size: 14px;
+}
+
+.receipt hr {
+    border: 1px dashed #00ffcc;
+}

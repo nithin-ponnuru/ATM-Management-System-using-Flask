@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>International Balance</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container receipt">
+    <h2>IPPB ATM RECEIPT</h2>
+
+    <p><strong>Transaction:</strong> International Balance Inquiry</p>
+    <p>Date & Time: {{ date }} {{ time }}</p>
+    <hr>
+
+    <p><strong>Available Dollars:</strong> ${{ balance }}</p>
+
+    <hr>
+    <p>Status: SUCCESS</p>
+
+    <a href="/logout">Exit</a>
+</div>
+
+</body>
+</html>

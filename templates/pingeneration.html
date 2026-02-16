@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PIN Generation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>ATM PIN Generation</h2>
+
+    <form method="POST">
+        <input type="text" name="last5" placeholder="Enter Last 5 Digits of Account" required>
+        <input type="text" name="otp" placeholder="Enter OTP" required>
+        <input type="password" name="new_pin" placeholder="Enter New 4 Digit PIN" required>
+        <button type="submit">Generate PIN</button>
+    </form>
+
+    <p class="error">{{ message }}</p>
+
+    <a href="/menu">Back to Menu</a>
+</div>
+</body>
+</html>

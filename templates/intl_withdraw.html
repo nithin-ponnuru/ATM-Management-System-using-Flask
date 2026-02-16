@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>International Withdraw</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>International Cash Withdraw</h2>
+
+    <form method="POST">
+        <input type="number" name="amount" placeholder="Enter Amount in Dollars" required>
+        <button type="submit">Withdraw</button>
+    </form>
+
+    {% if error %}
+        <p class="error">{{ error }}</p>
+    {% endif %}
+
+    <a href="/logout">Exit</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Withdraw</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>CASH WITHDRAW</h2>
+
+    <form method="POST">
+        <input type="number" name="amount" placeholder="Enter Amount" required>
+        <button type="submit">Withdraw</button>
+    </form>
+
+    {% if error %}
+        <p class="error">{{ error }}</p>
+    {% endif %}
+
+    <a href="/menu">Back to Menu</a>
+</div>
+
+</body>
+</html>

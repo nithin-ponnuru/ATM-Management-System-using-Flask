@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bank Transfer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>BANK TRANSFER</h2>
+
+    <form method="POST">
+        <input type="text" name="receiver" placeholder="Receiver Account No" required>
+        <input type="number" name="amount" placeholder="Amount" required>
+        <button type="submit">Transfer</button>
+    </form>
+
+    {% if error %}
+        <p class="error">{{ error }}</p>
+    {% endif %}
+
+    <a href="/menu">Back to Menu</a>
+</div>
+
+</body>
+</html>
